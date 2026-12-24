@@ -11,6 +11,9 @@ The pipeline processes transportation and ride-hailing data through a Medallion 
 
 The project focuses on data ingestion, transformation, data quality validation, incremental data processing, and analytical data modelling.
 
+<img width="14204" height="4628" alt="architecture" src="https://github.com/user-attachments/assets/2d588b79-d1d0-4d4d-9720-8fe348f07d14" />
+
+
 ## Technologies Used
 
 - **Cloud Storage:** AWS S3
@@ -130,4 +133,4 @@ Transportation/
 
 The objective of this project is to demonstrate practical Data Engineering skills by building a structured data pipeline that ingests, processes, validates, and integrates transportation datasets using modern cloud-based data engineering technologies.
 
-<img width="14204" height="4628" alt="architecture" src="https://github.com/user-attachments/assets/1b5a0966-c8a2-42cd-b551-2bca9753ec74" />
+
