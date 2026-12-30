@@ -16,7 +16,6 @@ The project focuses on data ingestion, transformation, data quality validation, 
 
 ## Technologies Used
 
-- **Cloud Storage:** AWS S3
 - **Data Platform:** Databricks
 - **Programming:** Python, PySpark, SQL
 - **Data Processing:** Databricks Lakeflow Declarative Pipelines
